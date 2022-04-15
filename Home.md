@@ -8,7 +8,7 @@ Zgodnie z instrukcją uruchomiłem symulator robota **turtlebot3** w wersji **wa
 Po zmniejszeniu prędkości robota zacząłem poruszać się nim po całym środowisku domowym w celu zbudowania mapy. Kolejne etapy tworzenia mapy przedstawiono na poniższych zdjęciach ekranu: 
 
 <div align="center">
- <img src="https://user-images.githubusercontent.com/80155305/163600012-5e5d258b-b882-41e4-9502-53069103809a.png" width="400" height="400"/> 
+ <img src="https://user-images.githubusercontent.com/80155305/163600012-5e5d258b-b882-41e4-9502-53069103809a.png" width="500" height="400"/> 
 </div>  
 
 <div align="center">
@@ -165,7 +165,7 @@ możliwie dokładnie i szybko ten pokój. System powinien reagować na odpowiedz
 * Poniżej widoczny jest zrzut ekranu po wykonaniu zadania odkurzania w pokoju ze śmietnikiem (**room_to_clean:=dumpster**).
 
 <div align="center">
- <img src="https://user-images.githubusercontent.com/80155305/163600817-2a853451-e9a8-4cac-9bfb-8a6cad30e18b.png"/> 
+ <img src="https://user-images.githubusercontent.com/80155305/163600817-2a853451-e9a8-4cac-9bfb-8a6cad30e18b.png" width="500" height="400"/> 
 </div>
 
 
