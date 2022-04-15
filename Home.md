@@ -165,7 +165,7 @@ możliwie dokładnie i szybko ten pokój. System powinien reagować na odpowiedz
 * Poniżej widoczny jest zrzut ekranu po wykonaniu zadania odkurzania w pokoju ze śmietnikiem (**room_to_clean:=dumpster**).
 
 <div align="center">
- <img src="https://user-images.githubusercontent.com/80155305/163600817-2a853451-e9a8-4cac-9bfb-8a6cad30e18b.png" width="500" height="400"/> 
+ <img src="https://user-images.githubusercontent.com/80155305/163600817-2a853451-e9a8-4cac-9bfb-8a6cad30e18b.png" width="500" height="300"/> 
 </div>
 
 
