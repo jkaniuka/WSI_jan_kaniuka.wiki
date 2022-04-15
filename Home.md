@@ -8,7 +8,10 @@ Zgodnie z instrukcją uruchomiłem symulator robota **turtlebot3** w wersji **wa
 Po zmniejszeniu prędkości robota zacząłem poruszać się nim po całym środowisku domowym w celu zbudowania mapy. Kolejne etapy tworzenia mapy przedstawiono na poniższych zdjęciach ekranu: 
 
 <div align="center">
- <img src="https://user-images.githubusercontent.com/80155305/163600012-5e5d258b-b882-41e4-9502-53069103809a.png" width="400" height="400"/>   
+ <img src="https://user-images.githubusercontent.com/80155305/163600012-5e5d258b-b882-41e4-9502-53069103809a.png" width="400" height="400"/> 
+</div>  
+
+<div align="center">
  <img src="https://user-images.githubusercontent.com/80155305/163600073-6f01b11e-bc12-4672-92da-4c040c295b5b.png"/> 
 </div>
 
