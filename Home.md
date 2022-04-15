@@ -49,22 +49,21 @@ węzła. Polecenie ruchu należy wydawać przy wykorzystaniu interfejsu akcji RO
 Poniżej widoczne jest zdjęcie ekranu z zaplanowaną trasą dojazdu do przebieralni (_dressing_room_):  
 
 <div align="center">
- <img src="uploads/e2fc7b014cdec6f3172487244968f6c4/image.png"/> 
+ <img src="https://user-images.githubusercontent.com/80155305/163600234-415b82a9-8bf8-42c3-a58c-da27ea93ff2b.png"/> 
 </div>
-
 
 
 ### Widok okna terminala z którego zadano polecenie: 
 
 1. Uruchomienie węzła z poziomu konsoli wraz z przekazaniem argumentu:  
 
-![image](uploads/c9e200cb58237bc1cf22adb3f8c972b0/image.png)  
+![image](https://user-images.githubusercontent.com/80155305/163600292-31ace736-f627-4b5b-979e-cdaf832f2c78.png)  
 
 2. Argument zostaje wczytany jako parametr.  
-![image](uploads/071f2bc3c4316d0888b5659923633f0f/image.png)
+![image](https://user-images.githubusercontent.com/80155305/163600310-0acca4fa-9af7-431d-aaf1-0e8f839da2ff.png)
 
 3. W konsoli mamy potwierdzenie rozpoczęcia oraz zakończenia wykonywania zleconej akcji.    
-![image](uploads/919911f7b51944358486aed2869dd3c3/image.png)
+![image](https://user-images.githubusercontent.com/80155305/163600330-a0ddfce7-8e14-4b96-8bd3-be72642ec3ac.png)
 
 
 
@@ -77,14 +76,19 @@ ze skanera laserowego są publikowane na temacie `/scan`. Węzeł utworzony w ty
 Na wstępie sprawdzono strukturę wiadomości przesyłanej na temacie `/scan`. Okazało się, że jest to wiadomość typu **_sensor_msgs/LaserScan_**
 
 <div align="center">
- <img src="uploads/087ed20b8a2fcfecf1800babd987a14d/image.png"/> 
+ <img src="https://user-images.githubusercontent.com/80155305/163600384-c097884c-0de6-4b9a-a707-12c04c36ce3d.png"/> 
 </div>
+
+
+
 
 Następnie sprawdzono, jakie pola zawiera ten typ wiadomości:  
     
 <div align="center">
- <img src="uploads/b3b2f9d23070dcdd88d7c7e62cc23a2e/image.png"/> 
+ <img src="https://user-images.githubusercontent.com/80155305/163600438-b63bed0a-db3c-4a4d-8678-47d3941c7d69.png"/> 
 </div>
+
+
 
 * Implementacja węzła przetwarzającego wiadomości z tematu `/scan` znajduje się w pliku **src/process_scan_data.cpp**. 
 * Utworzono dedykowaną strukturę wiadomości (**scan_min_array.msg**) zawiarającą listę odczytów z czujników sektorowych. Struktura zawiera jedno pole - listę liczb w formacie _float32_. 
@@ -94,21 +98,28 @@ Następnie sprawdzono, jakie pola zawiera ten typ wiadomości:
 * Częstotliwość nadawania wiadomości na teamcie `/vacuum_sensors` dobrano tak, aby była równa częstotliwości z jaką publikowane są wiadomości na temacie `/scan` tzn. 5 Hz - poniżej widoczny jest zrzut ekranu z odczytania wartości częstotliwości.
 
 <div align="center">
- <img src="uploads/831d8f384751fbbbe737cce1e74e5eb0/image.png"/> 
+ <img src="https://user-images.githubusercontent.com/80155305/163600478-7231b551-496d-40d3-96bb-d90650a8c8db.png"/> 
 </div>
+
+
 
 Testy systemu dla różnych pozycji robota w środowisku przebiegły pomyślnie:   
 * podział na 2 sektory (pierwszy czujnik sektorowy obejmuje całą lewą stronę robota, a drugi czujnik obejmuje całą prawą stronę)
 
 <div align="center">
- <img src="uploads/01ac85bc73abca2390a5e77836edf736/image.png"/> 
+ <img src="https://user-images.githubusercontent.com/80155305/163600522-25d9b8a3-d923-4229-b6c3-c00d341fe8c2.png"/> 
 </div>
+
+
 
 * podział na 4 sektory (każdy z czujników obejmuję ćwiartkę obszaru wokół robota - wykryto przeszkodę w obszarze 1 oraz 3)
 
 <div align="center">
- <img src="uploads/667a9eaad1679fd0ef37d648ca9d0503/image.png"/> 
+ <img src="https://user-images.githubusercontent.com/80155305/163600571-126bd1e2-a081-4c07-9794-c190a3b67994.png"/> 
 </div>
+
+
+
 
 # Zadanie 4 - Odkurzanie zadanego pokoju  
 
@@ -123,13 +134,16 @@ możliwie dokładnie i szybko ten pokój. System powinien reagować na odpowiedz
 - Algorytm wyznacza kolejne punkty (wraz z optymalną orientacją robota) bazując na wymiarach pokoju oraz na średnicy robota (zakładam, że pod robotem jest odkurzacz, który pokrywa obszar o promieniu robota).
 
 <div align="center">
- <img src="uploads/f217c92026a0ff335c65e31f88ee6a09/image.png"/> 
+ <img src="https://user-images.githubusercontent.com/80155305/163600767-9244c47e-6bc9-4152-bac9-d37f16755bf9.png"/> 
 </div>
+
+
+
 
 - Działanie głównego węzła ROS (`src/clean_room.cpp`) najprościej opisać poniższym diagramem.
 
 <div align="center">
- <img src="uploads/afff95eee558b52dc6119354b149cebf/image.png"/> 
+ <img src="https://user-images.githubusercontent.com/80155305/163600655-8b561575-c548-4451-b3be-9229ef237708.png"/> 
 </div>
 
 
@@ -148,6 +162,8 @@ możliwie dokładnie i szybko ten pokój. System powinien reagować na odpowiedz
 * Poniżej widoczny jest zrzut ekranu po wykonaniu zadania odkurzania w pokoju ze śmietnikiem (**room_to_clean:=dumpster**).
 
 <div align="center">
- <img src="uploads/31a8ab178029d25529365bc1af2e750b/image.png"/> 
+ <img src="https://user-images.githubusercontent.com/80155305/163600817-2a853451-e9a8-4cac-9bfb-8a6cad30e18b.png"/> 
 </div>
+
+
 
